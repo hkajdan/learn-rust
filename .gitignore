@@ -1,0 +1,26 @@
+# Rust specific
+/target/
+**/target/
+*.rs.bk
+
+# Cargo
+.cargo/
+
+# IDE/Editor
+.idea/
+.vscode/
+*.swp
+
+# Common build artifacts
+/Debug/
+/Release/
+/build/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
